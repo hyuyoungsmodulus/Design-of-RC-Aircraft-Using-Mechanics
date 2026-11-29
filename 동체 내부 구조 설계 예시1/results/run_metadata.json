@@ -1,0 +1,83 @@
+{
+  "units": {
+    "length": "mm",
+    "force": "N",
+    "moment": "N mm",
+    "area": "mm^2",
+    "stress": "MPa"
+  },
+  "inputs": {
+    "stl": {
+      "filename": "Fuselage_stl.stl",
+      "sha256": "396e9908409ddb496be278187f10ef891262effeaa882d547c761f53ec285cc6"
+    },
+    "module": {
+      "filename": "module.py",
+      "sha256": "cbe181fb43c3dd23e3b706ca7df538eb71c3d109dd069b4528ffb79da7596be3"
+    },
+    "image": {
+      "filename": "SFD_and_BMD.png",
+      "sha256": "90c0d43f7b4b5f712b146d518a8989f4fc61a9d62a45ba2378a45d6b7139af4c"
+    }
+  },
+  "parameters": {
+    "stl": null,
+    "image": null,
+    "module": null,
+    "loads_csv": null,
+    "out": "C:\\Users\\권정연\\Desktop\\동체 내부 구조 설계 예시1\\results",
+    "step": 0.1,
+    "skin": 0.4,
+    "limit": 35.0,
+    "margin": 1e-06,
+    "min_area": 0.0,
+    "n_min": 8,
+    "n_max": 20,
+    "x_origin": -92.08,
+    "stl_scale": 1.0,
+    "section_mode": "skin-envelope",
+    "body_patches": null,
+    "no_plots": false
+  },
+  "body_patch_ids": [
+    0,
+    152,
+    266,
+    387
+  ],
+  "body_x_extent_mm": [
+    -92.08,
+    375.635
+  ],
+  "graph_extent_mm": [
+    0,
+    467.72
+  ],
+  "regular_grid_count": 4678,
+  "unique_stations": 4689,
+  "load_cases": 4702,
+  "best_area_each_mm2": 0.0,
+  "tied_stringer_counts": [
+    8,
+    12,
+    16,
+    20
+  ],
+  "zero_area_meaning": "If A>0 is required, 0 is an infimum; specify --min-area for a physical positive bound.",
+  "assumptions": [
+    "STL X=-92.08 maps to load x=0; +X aft; STL units mm (user confirmed).",
+    "Uniform stringer area along the complete fuselage; counts 8,12,16,20 by default (step 4).",
+    "Skin envelope uses the convex hull of selected fuselage slice points; mounting recesses are bridged.",
+    "Perimeter is converted to an equivalent circular section, following the supplied module.",
+    "Skin is treated as the thin-wall reference line; no outer-to-mid-surface offset.",
+    "Skin carries bending via equivalent boom areas. Stringers carry direct stress; skin carries shear.",
+    "Vertical shear acts through the circular shear center; torque is zero.",
+    "No axial force, buckling, local stress concentration, joint sizing or manufacturing constraints are included.",
+    "Stress constraints are separate abs(direct)<35 and abs(shear)<35 MPa by default, not a von Mises criterion.",
+    "Image digitization is approximate: 0.2643 mm/pixel, 0.01645 N/pixel, 1.488 N mm/pixel.",
+    "0.1 mm station spacing is interpolation resolution, not input-image accuracy.",
+    "At 139.78..140.60 mm the SFD uses the annotated -2.842 N at 140.60-left and preceding slope; this short segment is unresolved in the PNG.",
+    "BMD jump at 140.60 mm retains both -194.302 and -453.027 N mm; SFD retains -2.842 and +2.222 N.",
+    "Last 0.005 mm difference between STL end and graph is clamped to the STL end one-sided limit."
+  ]
+}
