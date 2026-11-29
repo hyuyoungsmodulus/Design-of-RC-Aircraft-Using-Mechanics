@@ -1,5 +1,0 @@
-﻿stringer_count,area_each_mm2,total_stringer_area_mm2,max_direct_MPa,max_shear_MPa,direct_at_x_mm,direct_side,shear_at_x_mm,shear_side,feasible,status,engine
-8,0.0,0.0,0.1647615384848299,0.04354242924118318,140.6,right,140.6,left,True,zero_area_feasible,attached_module
-12,0.0,0.0,0.15562565409296641,0.0448738423547842,140.6,right,140.6,left,True,zero_area_feasible,attached_module
-16,0.0,0.0,0.15254632523383196,0.045336207516811645,140.6,right,140.6,left,True,zero_area_feasible,attached_module
-20,0.0,0.0,0.15114148971669555,0.04554958730393634,140.6,right,140.6,left,True,zero_area_feasible,attached_module
